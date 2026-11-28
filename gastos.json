@@ -1,0 +1,17 @@
+[
+  {
+    "descricao": "Mercado",
+    "valor": 152.5,
+    "categoria": "Alimentação"
+  },
+  {
+    "descricao": "Uber",
+    "valor": 150,
+    "categoria": "Transporte"
+  },
+  {
+    "descricao": "uber",
+    "valor": 44.5,
+    "categoria": "transporte"
+  }
+]
